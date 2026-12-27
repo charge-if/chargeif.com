@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChargeIf: is it worth going to charge?</title>
+<meta name="description" content="A car app for UK plug-in hybrid drivers. Say how long you're waiting and see if there's time to charge for less than petrol and get back.">
+<link rel="canonical" href="https://chargeif.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ChargeIf">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="ChargeIf: is it worth going to charge?">
+<meta property="og:description" content="A car app for UK plug-in hybrid drivers. Say how long you're waiting and see if there's time to charge for less than petrol and get back.">
+<meta property="og:url" content="https://chargeif.com/">
+<meta property="og:image" content="https://chargeif.com/img/share.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta property="og:image:alt" content="ChargeIf. Time for a quick charge?">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a1b21">
+<link rel="icon" href="/img/pin.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="wrap top">
+  <a class="brand" href="/"><svg viewBox="20 20 68 68" aria-hidden="true"><path fill="currentColor" fill-rule="evenodd" d="M54,23C38,23 26,35 26,50C26,66 44,79 51,85Q54,87.5 57,85C64,79 82,66 82,50C82,35 70,23 54,23Z M58,31L39,54H52L49,71L69,46H56Z"/></svg>ChargeIf</a>
+  <nav aria-label="Main">
+    <ul class="links">
+      <li><a href="#how">How it works</a></li>
+      <li><a href="#limits">Its limits</a></li>
+      <li><a href="#covers">Cars and chargers</a></li>
+    </ul>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+<div class="hero">
+  <div class="wrap opening">
+    <div>
+      <h1>You're waiting here. Is it worth going to charge?</h1>
+      <p class="lede">ChargeIf works that out on your car's own screen. It finds public chargers nearby, takes off the drive both ways and compares the cost with petrol.</p>
+      <a class="button" href="#video">Watch how it works</a>
+      <p class="small">For UK plug-in hybrids with Android Automotive built in. ChargeIf isn't out yet. It's being prepared for internal testing.</p>
+    </div>
+    <figure class="wait">
+      <svg viewBox="0 0 500 330" role="img" aria-label="A ring split into the 90 minutes: 4 driving there, 72 charging, 4 driving back and 10 to spare.">
+        <defs>
+          <pattern id="grid" width="111" height="279" patternUnits="userSpaceOnUse" patternTransform="rotate(-23)">
+            <path d="M0 0H111M0 93H111M0 186H111M0 0V93M77 93V279" fill="none" stroke="#3d8685" stroke-width="5"/>
+          </pattern>
+          <linearGradient id="fade"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".6" stop-color="#fff" stop-opacity=".24"/></linearGradient>
+          <mask id="right"><rect x="-300" y="-500" width="1600" height="1600" fill="url(#fade)"/></mask>
+        </defs>
+        <rect x="-300" y="-500" width="1600" height="1600" fill="url(#grid)" mask="url(#right)"/>
+        <g fill="none" stroke-linecap="round">
+          <path d="M32 292C130 292 89 230 143 230H286C371 230 336 292 415 292H1400" stroke="#112b32" stroke-width="25"/>
+          <path d="M32 292C130 292 89 230 143 230H286C371 230 336 292 415 292H1400" stroke="#71f3bd" stroke-width="10"/>
+          <circle cx="32" cy="292" r="18" fill="#0a1b21" stroke="#71f3bd" stroke-width="10"/>
+        </g>
+        <g transform="translate(245 158)">
+          <circle r="140" fill="#124248"/>
+          <circle r="121" fill="#0a1b21"/>
+          <g fill="none" stroke-width="13" transform="rotate(-90)">
+            <circle r="122" stroke="#f5fcfb" pathLength="90" stroke-dasharray="3 87" stroke-dashoffset="-0.5"/>
+            <circle class="charge" r="122" stroke="#71f3bd" pathLength="90" stroke-dasharray="71 19" stroke-dashoffset="-4.5"/>
+            <circle r="122" stroke="#f5fcfb" pathLength="90" stroke-dasharray="3 87" stroke-dashoffset="-76.5"/>
+            <circle r="122" stroke="#5f8f94" pathLength="90" stroke-dasharray="9 81" stroke-dashoffset="-80.5"/>
+          </g>
+          <text y="22" font-size="104">72</text>
+          <text class="unit" y="56" font-size="21">minutes charging</text>
+        </g>
+      </svg>
+      <ul class="split">
+        <li style="--key: var(--paper)">4 min there</li>
+        <li style="--key: var(--mint)">72 min charging</li>
+        <li style="--key: var(--paper)">4 min back</li>
+        <li style="--key: #5f8f94">10 min to spare</li>
+      </ul>
+      <figcaption>One real 90-minute wait in central Birmingham, 26 December 2026. Estimates, without live traffic.</figcaption>
+    </figure>
+  </div>
+</div>
+
+  <section class="wrap section film" id="video" aria-labelledby="video-title">
+    <h2 id="video-title">See it in 80 seconds</h2>
+    <figure>
+      <video controls playsinline preload="metadata" loading="lazy" width="1920" height="1080" poster="/img/poster.jpg" aria-label="ChargeIf promo video">
+        <source src="/chargeif-promo.mp4" type="video/mp4">
+        <track kind="captions" src="/chargeif-promo.vtt" srclang="en-GB" label="English" default>
+        <a href="/chargeif-promo.mp4">Download the video</a>
+      </video>
+      <figcaption>
+        <cite>ChargeIf: time for a quick charge? Voice by elevenlabs.io</cite>
+        It follows one real search in Birmingham on 26 December 2026. Prices and availability change. The 50p parking price is an example.
+      </figcaption>
+    </figure>
+    <details>
+      <summary>Read the transcript</summary>
+          <p>You're parked up for ninety minutes, and the battery's at thirty-five percent. Is there time to go and charge somewhere cheaper than petrol, and still get back? ChargeIf works that out, on the car's own screen.</p>
+          <p>Say how long you've got, and how early you'd like to be back. It looks up public Type 2 chargers nearby, takes off the drive both ways, and compares the cost with petrol. This one's nineteen pence a unit. You'd get seventy-two minutes on charge, unplug at ten thirty-four, and be back by ten thirty-seven.</p>
+          <p>Compare shows the sums. One pound fifty-two to charge, against two pounds sixty-eight for the same miles on petrol. It doesn't know what parking costs here, and it says so. Type in the price, and you get a straight answer. Go, and save thirty-four pence.</p>
+          <p>Only got half an hour? The same trip saves six pence, before parking. You might as well finish your coffee.</p>
+          <p>If you do go, tap Navigate. Then come back to ChargeIf for the time to leave, and directions to where you started. No account, and no ads. ChargeIf. Time for a quick charge?</p>
+    </details>
+  </section>
+
+  <section class="wrap section" id="how" aria-labelledby="how-title">
+    <h2 id="how-title">How it works</h2>
+    <ol class="steps">
+      <li>
+        <div>
+          <h3>Say how long you've got</h3>
+          <p>Pick a wait, or set your own while you're parked. Keep a few minutes back if you'd like to be early. The clock starts when you tap Find chargers.</p>
+        </div>
+        <picture>
+          <source media="(max-width: 40rem)" srcset="/img/early-phone.webp" width="960" height="822">
+          <img class="screen" src="/img/early.webp" width="1400" height="599" loading="lazy" alt="The wait form, set to 90 minutes with 10 minutes back early and the drive there and back included.">
+        </picture>
+      </li>
+      <li>
+        <div>
+          <h3>See what's worth the drive</h3>
+          <p>ChargeIf estimates the drive there and back, then works out how much charge fits in between. Here, 19p/kWh at a hotel 1.4 miles away comes out 86p cheaper than petrol, before parking.</p>
+        </div>
+        <picture>
+          <source media="(max-width: 40rem)" srcset="/img/map-phone.webp" width="1130" height="822">
+          <img class="screen" src="/img/map.webp" width="1400" height="599" loading="lazy" alt="A map of Birmingham with two chargers, both marked Check first. The nearest is 19p at Park Regis Hotel, 1.4 miles away, £0.86 less before parking.">
+        </picture>
+      </li>
+      <li>
+        <div>
+          <h3>Check the sums</h3>
+          <p>£1.52 to charge, £2.68 for the same miles on petrol. Take off 30p for the round trip and you get the 86p. Compare shows every figure it used.</p>
+        </div>
+        <picture>
+          <source media="(max-width: 40rem)" srcset="/img/compare-phone.webp" width="960" height="822">
+          <img class="screen" src="/img/compare.webp" width="1400" height="599" loading="lazy" alt="The cost comparison. 4 minutes out and 4 back, arrive 21:21, charge ends 22:34, back 22:37 with 10 minutes spare. £1.52 to charge against £2.68 on petrol.">
+        </picture>
+      </li>
+      <li>
+        <div>
+          <h3>Go, and get back on time</h3>
+          <p>Navigate opens the charger in your car's navigation app. Come back to ChargeIf for the time to leave and directions to where you started. It won't sound an alarm, so keep an eye on the clock.</p>
+        </div>
+        <picture>
+          <source media="(max-width: 40rem)" srcset="/img/return-phone.webp" width="960" height="660">
+          <img class="screen" src="/img/return.webp" width="1400" height="599" loading="lazy" alt="The return screen, back by 22:47. Directions back says leave by 22:34, with 10 minutes spare and no live traffic.">
+        </picture>
+      </li>
+    </ol>
+    <p class="small taken">Real screens from one search in central Birmingham on the evening of 26 December 2026. Prices and availability change. Map data © Google.</p>
+  </section>
+
+  <section class="limits" id="limits" aria-labelledby="limits-title">
+    <div class="wrap section">
+      <h2 id="limits-title">What it doesn't know</h2>
+      <p>A cheap charger in an expensive car park isn't cheap. ChargeIf would rather tell you there's a gap than guess.</p>
+
+      <h3>What most parking costs</h3>
+      <p>It has checked prices for Heartlands Hospital in Birmingham and some charging bays in four York car parks. For some other sites it has a hint from a map. Unless it has a confirmed price, it tells you to check first. It won't confirm a saving until you've typed in the total.</p>
+      <div class="pair">
+        <figure>
+          <img class="screen" src="/img/details.webp" width="960" height="668" loading="lazy" alt="Park Regis Hotel, 19p/kWh, £1.52 before parking. 72 min charge. Check parking first.">
+          <figcaption>Before. The parking price is missing, and it says so.</figcaption>
+        </figure>
+        <figure>
+          <img class="screen" src="/img/saving.webp" width="960" height="668" loading="lazy" alt="The same charger with £0.50 parking added. £2.01 total. Save £0.34.">
+          <figcaption>After. The 50p is an example we typed in, not the real price there. The clock had moved on a minute, so the sums shift slightly.</figcaption>
+        </figure>
+      </div>
+
+      <div class="unknowns">
+        <div>
+          <h3>What the traffic's doing</h3>
+          <p>Drive times leave out live traffic and closures. In the West Midlands they come from a road map. Everywhere else they're a rougher estimate from straight-line distance. Leave yourself some slack.</p>
+        </div>
+        <div>
+          <h3>Whether the bay will still be free</h3>
+          <p>You see the latest report and how old it is. That isn't a reservation, and someone may get there first.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap section short" aria-labelledby="short-title">
+    <div>
+      <h2 id="short-title">Only got half an hour?</h2>
+      <p>The same trip saves 6p, before parking. You might as well finish your coffee.</p>
+      <p class="small">Same evening, same place. Map data © Google.</p>
+    </div>
+    <picture>
+          <source media="(max-width: 40rem)" srcset="/img/short-phone.webp" width="1130" height="822">
+          <img class="screen" src="/img/short.webp" width="1400" height="599" loading="lazy" alt="The same Birmingham charger for a 30-minute wait, marked Check first. £0.06 less before parking.">
+        </picture>
+  </section>
+
+  <section class="wrap section covers" id="covers" aria-labelledby="covers-title">
+    <h2 id="covers-title">Cars and chargers</h2>
+    <dl>
+      <div>
+        <dt>Your car</dt>
+        <dd>
+          <p>A plug-in hybrid with Android Automotive OS, the system built into the car. That's different from Android Auto, which runs from your phone.</p>
+          <p>ChargeIf comes with profiles for the UK BYD Atto 2 DM-i Boost and Active. You can enter your own mpg and miles per kWh.</p>
+        </dd>
+      </div>
+      <div>
+        <dt>Chargers</dt>
+        <dd>
+          <p>Public Type 2 AC chargers in the UK. Type 2 is the usual plug for slower public charging, the kind that suits an hour or two parked up. It only lists networks that publish open data, so some chargers will be missing.</p>
+        </dd>
+      </div>
+      <div>
+        <dt>Prices</dt>
+        <dd>
+          <p>Published pay-as-you-go prices, or your own rate if you use a charging scheme. You need an internet connection for fresh ones. ChargeIf doesn't start the charger or take payment.</p>
+        </dd>
+      </div>
+      <div>
+        <dt>Your data</dt>
+        <dd>
+          <p>No account, no ads, no analytics. This website has no analytics or cookies either. <a href="/privacy/">Read the privacy notice</a>.</p>
+        </dd>
+      </div>
+    </dl>
+  </section>
+</main>
+
+<footer class="wrap foot small">
+  <a href="/privacy/">Privacy</a>
+  <p>Charger data comes from the <a href="https://mcrdavid.github.io/OEVM/">Open UK EV Charger Map</a>. Contains public sector information licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Petrol prices come from the <a href="https://github.com/matthewgall/fuelfinder-archive">Fuel Finder archive</a>. Road and parking data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a>. Maps in the app screens: map data © Google.</p>
+  <p>ChargeIf is independent. It isn't made or endorsed by BYD, Google or any charging network.</p>
+</footer>
+</body>
+</html>
