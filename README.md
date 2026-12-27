@@ -2,10 +2,10 @@
 
 The website for ChargeIf, an app that tells UK plug-in hybrid drivers whether it's worth going to charge while they wait.
 
-It's plain HTML and CSS with no build step. Everything the site serves is in `site/`.
+It's plain HTML and CSS with no build step. Everything the site serves is in `docs/`, because GitHub Pages can publish that folder without a workflow.
 
 ~~~sh
-npx serve site
+npx serve docs
 ~~~
 
 Keep it free of analytics, cookies, trackers and third-party embeds. The site says it has none.
